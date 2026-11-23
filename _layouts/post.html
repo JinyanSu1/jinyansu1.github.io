@@ -20,10 +20,8 @@ layout: default
       {{ content }}
     </div>
     <footer class="post-footer">
-      {% if page.categories contains 'technical' %}
-      <a href="{{ '/technical-blog' | relative_url }}" class="back-to-blog">&larr; Back to Tech Blog</a>
-      {% elsif page.categories contains 'personal' %}
-      <a href="{{ '/personal-blog' | relative_url }}" class="back-to-blog">&larr; Back to Personal Blog</a>
+      {% if page.categories contains 'technical' or page.categories contains 'personal' %}
+      <a href="{{ '/personal-blog' | relative_url }}" class="back-to-blog">&larr; Back to Blog</a>
       {% else %}
       <a href="{{ '/' | relative_url }}" class="back-to-blog">&larr; Back Home</a>
       {% endif %}

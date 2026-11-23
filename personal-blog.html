@@ -1,18 +1,18 @@
 ---
 layout: default
-title: Personal Blog
+title: Blog
 permalink: /personal-blog/
 ---
 <div class="blog-container">
-  <h1 class="page-title">Personal Blog</h1>
+  <h1 class="page-title">Blog</h1>
 
-  {% assign personal_posts = site.posts | where_exp: "post", "post.categories contains 'personal'" %}
+  {% assign blog_posts = site.posts %}
 
-  {% if personal_posts.size == 0 %}
+  {% if blog_posts.size == 0 %}
     <p><em>No posts yet — check back soon!</em></p>
   {% endif %}
 
-  {% for post in personal_posts %}
+  {% for post in blog_posts %}
   <div class="blog-post-card" data-tags="{{ post.tags | join: ',' }}">
     <h2 class="blog-post-card-title">
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>

@@ -145,6 +145,16 @@
     margin: 1.5em 0;
   }
 
+  // Caption line placed right under an image (<p class="post-caption">)
+  .post-caption {
+    margin-top: -2.4em;
+    margin-bottom: 2em;
+    text-align: center;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: $color-text-muted;
+  }
+
   // Make wide tables scroll horizontally instead of overflowing the page.
   table {
     display: block;
